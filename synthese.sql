@@ -170,9 +170,12 @@ SELECT
     -- Date (de la visite)
     v.date_min,
     v.date_max,
-    -- Observateurs (de la visite)
-    obs.observers,
+    -- Saisisseur
     v.id_digitiser,
+    -- Noms observateurs : alimentent le champ observers (txt)
+    obs.observers,
+    -- IDs observateurs : alimentent gn_synthese.cor_observer_synthese
+    obs.ids_observers,
     -- Commentaires
     v.comments AS comment_context,
     o.comments AS comment_description,
@@ -185,6 +188,10 @@ SELECT
         'chiro_activity', ref_nomenclatures.get_nomenclature_label((oc."data" ->> 'chiro_activity')::integer),
         'chiros_spot', ref_nomenclatures.get_nomenclature_label((oc."data" ->> 'id_nomenclature_chiros_spot')::integer)
     )) as additional_data,
+    -- Champs techniques / suivi
+    s.id_base_site,
+    v.id_base_visit,
+    o.id_observation,
     GREATEST(v.meta_update_date, s.meta_update_date) AS meta_update_date
 FROM gn_monitoring.t_observations o
 LEFT JOIN gn_monitoring.t_observation_complements oc USING (id_observation)
