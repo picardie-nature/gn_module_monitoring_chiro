@@ -1,25 +1,1015 @@
 {
   "types": [
     {
-      "mnemonique": "TEST_METEO",
-      "label_default": "Météo",
-      "definition_default": "Météo (protocôle de suivi test)"
+      "mnemonique": "TYPE_GITE_CHIRO",
+      "label_default": "Type de gîte à chiroptères",
+      "definition_default": "Nomenclature 2025 du GT National pour le suivi de gîtes à chiroptères, sur deux niveaux. "
+    },
+    {
+      "mnemonique": "CONDITIONS_ACCES",
+      "label_default": "Conditions d'accès au site",
+      "definition_default": "Nomenclature listant les conditions d'accès au gîte pour le suivi de gîtes chiroptères"
+    },
+    {
+      "mnemonique": "CONTRAINTES_PROSPECTION",
+      "label_default": "Contraintes de prospection",
+      "definition_default": "Nomenclature listant les contraintes de prospection pour le suivi de gîtes chiroptères"
+    },
+    {
+      "mnemonique": "TYPE_PROPRIETAIRE",
+      "label_default": "Type de propriétaire du site",
+      "definition_default": "Nomenclature pour savoir quel type de propriétaire détient le site pour le suivi de gîtes chiroptères"
+    },
+    {
+      "mnemonique": "GESTIONNAIRE",
+      "label_default": "Gestionnaire du site",
+      "definition_default": "Nomenclature identifiant le gestionnaire du site pour le suivi de gîtes chiroptères"
+    },
+    {
+      "mnemonique": "TYPE_VISITE_CHIRO",
+      "label_default": "Type de visite",
+      "definition_default": "Type de visite effectuée dans le cadre d'un suivi de gîte à chiroptères"
+    },
+    {
+      "mnemonique": "TYPE_EVENT",
+      "label_default": "Type d'évènements",
+      "definition_default": "Nomenclature d'évènements pour le suivi de gîtes chiroptères"
+    },
+    {
+      "mnemonique": "TRACE_GUANO",
+      "label_default": "Trace de guano",
+      "definition_default": "Nomenclature pour le suivi de gîtes chiroptères"
+    },
+    {
+      "mnemonique": "TYPE_ACTIVITE_CHIRO",
+      "label_default": "Type d'activité chiroptères",
+      "definition_default": "Nomenclature d'activité chiroptères pour le suivi de gîtes chiroptères"
+    },
+    {
+      "mnemonique": "EMPLACEMENT_CHIROS",
+      "label_default": "Emplacement fonctionnel",
+      "definition_default": "Nomenclature des emplacements fonctionnels : emplacement des individus observés au sein d'un gîte à chiroptères"
     }
   ],
   "nomenclatures": [
     {
-      "type":"TEST_METEO",
-      "cd_nomenclature": "METEO_B",
-      "mnemonique": "Beau",
-      "label_default": "Beau temps",
-      "definition_default": "Beau temps (test)"
+      "type":"TYPE_SITE",
+      "cd_nomenclature": "CHI",
+      "mnemonique": "Site chiroptère",
+      "label_default": "Site chiroptère",
+      "definition_default": "Site pour le suivi des chiroptères"
     },
     {
-      "type":"TEST_METEO",
-      "cd_nomenclature": "METEO_M",
-      "mnemonique": "Mauvais",
-      "label_default": "Mauvais temps",
-      "definition_default": "Mauvais temps (test)"
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0100",
+      "mnemonique": "Cavité naturelle",
+      "label_default": "Cavité naturelle",
+      "definition_default": "Partie creuse, d'origine naturelle, dans la roche ou le sol (même si l’homme y est intervenu en modifiant certaines parties)."
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0101",
+      "mnemonique": "Abri sous roche",
+      "label_default": "Abri sous roche",
+      "definition_default": "Cavité naturelle peu profonde s'enfonçant dans une paroi rocheuse, souvent à la base de celle-ci."
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0102",
+      "mnemonique": "Aven / Gouffre / Abîme / Scialet",
+      "label_default": "Aven / Gouffre / Abîme / Scialet ",
+      "definition_default": "Cavité naturelle à tendance verticale."
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0103",
+      "mnemonique": "Grotte / Caverne",
+      "label_default": "Grotte / Caverne",
+      "definition_default": "Cavité naturelle à tendance horizontale."
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0104",
+      "mnemonique": "Terrier",
+      "label_default": "Terrier",
+      "definition_default": "cavité creusée par un animal dans le sol"
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0105",
+      "mnemonique": "Autre",
+      "label_default": "Autre",
+      "definition_default": ""
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0200",
+      "mnemonique": "Milieu rocheux",
+      "label_default": "Milieu rocheux",
+      "definition_default": "Affleurement rocheux accessible depuis la surface. Parmi les milieux rocheux, on distingue les escarpements rocheux créés par le travail des eaux, les rochers proprement dits et les éboulis rocheux."
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0201",
+      "mnemonique": "Chaos rocheux",
+      "label_default": "Chaos rocheux",
+      "definition_default": "Amas de gros blocs, propice aux espèces cavernicoles (oreillards, petits rhino, …)"
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0202",
+      "mnemonique": "Eboulis rocheux",
+      "label_default": "Eboulis rocheux",
+      "definition_default": "Amas de petites pierres, propice aux espèces fissuricoles."
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0203",
+      "mnemonique": "Falaise",
+      "label_default": "Falaise",
+      "definition_default": "Escarpement rocheux créé par le travail des eaux."
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0204",
+      "mnemonique": "Autre",
+      "label_default": "Autre",
+      "definition_default": "Autre milieu rocheux."
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0300",
+      "mnemonique": "Arbre gîte",
+      "label_default": "Arbre gîte",
+      "definition_default": "Arbre susceptible d'héberger des chauves-souris."
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0400",
+      "mnemonique": "Cavité anthropique",
+      "label_default": "Cavité anthropique",
+      "definition_default": "Partie creuse, creusée par l'humain, dans la roche ou le sol (même si, à l’abandon depuis un certain temps, elle semble avoir repris une certaine naturalité)."
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0401",
+      "mnemonique": "Carrière d'extraction",
+      "label_default": "Carrière d'extraction",
+      "definition_default": "Cavité d'où l'on extrait des matières pour l'industrie, parfois semi-souterraines, y compris de faibles dimensions, même abandonnées ou en cas de changement d’usage (catacombes, champignonière, galerie…)"
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0402",
+      "mnemonique": "Mine",
+      "label_default": "Mine",
+      "definition_default": "Cavité d'où l'on extrait des matières pour l'industrie, parfois semi-souterraines."
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0403",
+      "mnemonique": "Habitat troglodytique",
+      "label_default": "Habitat troglodytique",
+      "definition_default": "Cavité creusée par l'humain servant d'habitation (maisons troglodytes, …)"
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0404",
+      "mnemonique": "Fausse grotte (enrochement)",
+      "label_default": "Fausse grotte (enrochement)",
+      "definition_default": "Construction ornementale reproduisant peu ou prou une grotte."
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0405",
+      "mnemonique": "Autre",
+      "label_default": "Autre",
+      "definition_default": "Autre cavité anthropique. Comprend par exemple les cavités de compensation, puits, …"
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0500",
+      "mnemonique": "Bâti",
+      "label_default": "Bâti",
+      "definition_default": "Structure artificielle construite par l'humain pour un usage spécifique."
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0501",
+      "mnemonique": "Maison",
+      "label_default": "Maison",
+      "definition_default": "Bâtiment à fonction d’habitat individuel"
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0502",
+      "mnemonique": "Immeuble",
+      "label_default": "Immeuble",
+      "definition_default": "Bâtiment à fonction d’habitat collectif"
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0503",
+      "mnemonique": "Château / manoir",
+      "label_default": "Château / manoir",
+      "definition_default": "Bâtiment à fonction d’habitat avec valeur patrimoniale, généralement de grandes dimensions, même en cas de changement d’usage"
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0504",
+      "mnemonique": "Cabanon / remise / abri de jardin",
+      "label_default": "Cabanon / remise / abri de jardin",
+      "definition_default": ""
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0505",
+      "mnemonique": "Bâtiment public",
+      "label_default": "Bâtiment public",
+      "definition_default": "Bâtiment accueillant du public :  école, mairie, salle des fêtes, …"
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0506",
+      "mnemonique": "Edifice religieux",
+      "label_default": "Edifice religieux",
+      "definition_default": ""
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0507",
+      "mnemonique": "Fortifications militaires",
+      "label_default": "Fortifications militaires",
+      "definition_default": "Structure militaire maçonée : citadelles, remparts, forts, fortins, douves, …"
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0508",
+      "mnemonique": "Blockhaus / bunker / casemate / poudrière",
+      "label_default": "Blockhaus / bunker / casemate / poudrière",
+      "definition_default": "Structure militaire bétonnée"
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0509",
+      "mnemonique": "Bâtiment d'élevage",
+      "label_default": "Bâtiment d'élevage",
+      "definition_default": "Bâtiment agricole accueillant des animaux domestiques : écuries, stabulations, bergeries, …"
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0510",
+      "mnemonique": "Bâtiment industriel",
+      "label_default": "Bâtiment industriel",
+      "definition_default": "Usine, centrale hydroélectrique, …"
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0511",
+      "mnemonique": "Grange / hangar",
+      "label_default": "Grange / hangar",
+      "definition_default": ""
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0512",
+      "mnemonique": "Tombe / caveau / fosse",
+      "label_default": "Tombe / caveau / fosse",
+      "definition_default": "Bâtiment à fonction funéraire, comprend généralement une valeur symbolique ou patrimoniale."
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0513",
+      "mnemonique": "Glacière",
+      "label_default": "Glacière",
+      "definition_default": ""
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0514",
+      "mnemonique": "Four à chaux",
+      "label_default": "Four à chaux",
+      "definition_default": ""
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0515",
+      "mnemonique": "Moulin",
+      "label_default": "Moulin",
+      "definition_default": ""
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0516",
+      "mnemonique": "Pigeonnier",
+      "label_default": "Pigeonnier",
+      "definition_default": ""
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0517",
+      "mnemonique": "Autre",
+      "label_default": "Autre",
+      "definition_default": "Autre structure bâtie. Comprend par exemple : ruines, maison pour chiro pour mesures compensatoires, …"
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0600",
+      "mnemonique": "Ouvrage d'art",
+      "label_default": "Ouvrage d'art",
+      "definition_default": "Construction de génie civil, autre qu’un bâtiment, qui permet d’assurer et/ou de protéger la continuité d’une voie de circulation. Il existe trois grands types d’ouvrages d’art routiers : les ponts, les ouvrages de soutènements et les tunnels."
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0601",
+      "mnemonique": "Pont / viaduc",
+      "label_default": "Pont / viaduc",
+      "definition_default": ""
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0602",
+      "mnemonique": "Aqueduc",
+      "label_default": "Aqueduc",
+      "definition_default": ""
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0603",
+      "mnemonique": "Buse / ponceau",
+      "label_default": "Buse / ponceau",
+      "definition_default": ""
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0604",
+      "mnemonique": "Tunnel",
+      "label_default": "Tunnel",
+      "definition_default": ""
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0605",
+      "mnemonique": "Château d'eau",
+      "label_default": "Château d'eau",
+      "definition_default": ""
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0606",
+      "mnemonique": "Barrage",
+      "label_default": "Barrage",
+      "definition_default": ""
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0607",
+      "mnemonique": "Mur de soutènement",
+      "label_default": "Mur de soutènement",
+      "definition_default": ""
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0608",
+      "mnemonique": "Autre",
+      "label_default": "Autre",
+      "definition_default": "Bief, décharge de crue, ..."
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0700",
+      "mnemonique": "Gite artificiel",
+      "label_default": "Gite artificiel",
+      "definition_default": "Construction déstinée à abriter des chauves-souris ou des oiseaux (nichoir)."
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0701",
+      "mnemonique": "Gîte fissuricole",
+      "label_default": "Gîte fissuricole",
+      "definition_default": "Gîte artificiel à destination des chiros fissuricoles, comprend de petites infractuosités. Briques, gîtes intégrés dans des constructions …"
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0702",
+      "mnemonique": "Gîte volume tube",
+      "label_default": "Gîte volume tube",
+      "definition_default": "Gîte artificiel à destination des chiros de plus grande taille, comprend une entrée donant sur un volume intérieur. Inclut les gîtes arboricoles découpés et refixés sur un autre arbre."
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0703",
+      "mnemonique": "Nichoir autres espèces",
+      "label_default": "Nichoir autres espèces",
+      "definition_default": "Gîte artificiel à destination d'autres espèces (oiseaux, micromammifères...) et utilisé par les chiros."
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0704",
+      "mnemonique": "Autre",
+      "label_default": "Autre",
+      "definition_default": "Autre gîte artificiel."
+    },
+    {
+      "type": "TYPE_GITE_CHIRO",
+      "cd_nomenclature": "0800",
+      "mnemonique": "Autre",
+      "label_default": "Autre",
+      "definition_default": "Tout type de gîte qui ne peut être attribué aux catégories proposées."
+    },
+    {
+      "type": "CONDITIONS_ACCES",
+      "cd_nomenclature": "Sans autorisation",
+      "mnemonique": "Sans autorisation",
+      "label_default": "Site non clôturé",
+      "definition_default": "Il est techniquement possible d'accéder au site sans autorisation du propriétaire"
+    },
+    {
+      "type": "CONDITIONS_ACCES",
+      "cd_nomenclature": "Sur autorisation",
+      "mnemonique": "Sur autorisation",
+      "label_default": "Accès impossible physiquement sans l'autorisation du propriétaire",
+      "definition_default": "L'accès au site est empêché par des moyens physiques (grille, portail...)"
+    },
+    {
+      "type": "CONDITIONS_ACCES",
+      "cd_nomenclature": "Non renseigné",
+      "mnemonique": "Non renseigné",
+      "label_default": "Non renseigné",
+      "definition_default": "Les conditions d'accès ne sont pas connues"
+    },
+    {
+      "type": "CONTRAINTES_PROSPECTION",
+      "cd_nomenclature": "Pas de contraintes",
+      "mnemonique": "Pas de contraintes",
+      "label_default": "Pas de contraintes",
+      "definition_default": "Pas de contraintes"
+    },
+    {
+      "type": "CONTRAINTES_PROSPECTION",
+      "cd_nomenclature": "Non possible debout",
+      "mnemonique": "Non possible debout",
+      "label_default": "Non possible debout",
+      "definition_default": "Non possible debout"
+    },
+    {
+      "type": "CONTRAINTES_PROSPECTION",
+      "cd_nomenclature": "Besoin de matériel spécifique (corde, échelle, ...)",
+      "mnemonique": "Besoin de matériel spécifique (corde, échelle, ...)",
+      "label_default": "Besoin de matériel spécifique (corde, échelle, ...)",
+      "definition_default": "Besoin de matériel spécifique (corde, échelle, ...)"
+    },
+    {
+      "type": "CONTRAINTES_PROSPECTION",
+      "cd_nomenclature": "Impossible (matériel existant insuffisant, comblé, ...)",
+      "mnemonique": "Impossible (matériel existant insuffisant, comblé, ...)",
+      "label_default": "Impossible (matériel existant insuffisant, comblé, ...)",
+      "definition_default": "Impossible (matériel existant insuffisant, comblé, ...)"
+    },
+    {
+      "type": "CONTRAINTES_PROSPECTION",
+      "cd_nomenclature": "Non renseigné",
+      "mnemonique": "Non renseigné",
+      "label_default": "Non renseigné",
+      "definition_default": "Non renseigné"
+    },
+    {
+      "type": "TYPE_PROPRIETAIRE",
+      "cd_nomenclature": "Privé (particulier ou inconnu)",
+      "mnemonique": "Privé (particulier ou inconnu)",
+      "label_default": "Privé (particulier ou inconnu)",
+      "definition_default": "Privé (particulier ou inconnu)"
+    },
+    {
+      "type": "TYPE_PROPRIETAIRE",
+      "cd_nomenclature": "Privé (entreprise)",
+      "mnemonique": "Privé (entreprise)",
+      "label_default": "Privé (entreprise)",
+      "definition_default": "Privé (entreprise)"
+    },
+    {
+      "type": "TYPE_PROPRIETAIRE",
+      "cd_nomenclature": "Association",
+      "mnemonique": "Association",
+      "label_default": "Association",
+      "definition_default": "Association"
+    },
+    {
+      "type": "TYPE_PROPRIETAIRE",
+      "cd_nomenclature": "Commune ou collectivité",
+      "mnemonique": "Commune ou collectivité",
+      "label_default": "Commune ou collectivité",
+      "definition_default": "Commune ou collectivité"
+    },
+    {
+      "type": "TYPE_PROPRIETAIRE",
+      "cd_nomenclature": "Département",
+      "mnemonique": "Département",
+      "label_default": "Département",
+      "definition_default": "Département"
+    },
+    {
+      "type": "TYPE_PROPRIETAIRE",
+      "cd_nomenclature": "Région",
+      "mnemonique": "Région",
+      "label_default": "Région",
+      "definition_default": "Région"
+    },
+    {
+      "type": "TYPE_PROPRIETAIRE",
+      "cd_nomenclature": "État",
+      "mnemonique": "État",
+      "label_default": "État",
+      "definition_default": "État"
+    },
+    {
+      "type": "TYPE_PROPRIETAIRE",
+      "cd_nomenclature": "Non renseigné",
+      "mnemonique": "Non renseigné",
+      "label_default": "Non renseigné",
+      "definition_default": "Non renseigné"
+    },
+    {
+      "type": "GESTIONNAIRE",
+      "cd_nomenclature": "Picardie Nature",
+      "mnemonique": "Picardie Nature",
+      "label_default": "Picardie Nature",
+      "definition_default": "Picardie Nature"
+    },
+    {
+      "type": "GESTIONNAIRE",
+      "cd_nomenclature": "CEN HDF",
+      "mnemonique": "CEN HDF",
+      "label_default": "CEN HDF",
+      "definition_default": "CEN HDF"
+    },
+    {
+      "type": "GESTIONNAIRE",
+      "cd_nomenclature": "PNR OPF",
+      "mnemonique": "PNR OPF",
+      "label_default": "PNR OPF",
+      "definition_default": "PNR OPF"
+    },
+    {
+      "type": "GESTIONNAIRE",
+      "cd_nomenclature": "ONF",
+      "mnemonique": "ONF",
+      "label_default": "ONF",
+      "definition_default": "ONF"
+    },
+    {
+      "type": "GESTIONNAIRE",
+      "cd_nomenclature": "CEN HDF | Picardie Nature",
+      "mnemonique": "CEN HDF | Picardie Nature",
+      "label_default": "CEN HDF | Picardie Nature",
+      "definition_default": "CEN HDF | Picardie Nature"
+    },
+    {
+      "type": "GESTIONNAIRE",
+      "cd_nomenclature": "CEN HDF | PNR OPF",
+      "mnemonique": "CEN HDF | PNR OPF",
+      "label_default": "CEN HDF | PNR OPF",
+      "definition_default": "CEN HDF | PNR OPF"
+    },
+    {
+      "type": "GESTIONNAIRE",
+      "cd_nomenclature": "CEN HDF | ONF",
+      "mnemonique": "CEN HDF | ONF",
+      "label_default": "CEN HDF | ONF",
+      "definition_default": "CEN HDF | ONF"
+    },
+    {
+      "type": "GESTIONNAIRE",
+      "cd_nomenclature": "Musée Maison de la Pierre",
+      "mnemonique": "Musée Maison de la Pierre",
+      "label_default": "Musée Maison de la Pierre",
+      "definition_default": "Musée Maison de la Pierre"
+    },
+    {
+      "type": "GESTIONNAIRE",
+      "cd_nomenclature": "SIVU du Mont Ganelon",
+      "mnemonique": "SIVU du Mont Ganelon",
+      "label_default": "SIVU du Mont Ganelon",
+      "definition_default": "SIVU du Mont Ganelon"
+    },
+    {
+      "type": "GESTIONNAIRE",
+      "cd_nomenclature": "Non renseigné",
+      "mnemonique": "Non renseigné",
+      "label_default": "Non renseigné",
+      "definition_default": "Non renseigné"
+    },
+    {
+      "type": "TYPE_VISITE_CHIRO",
+      "cd_nomenclature": "Prospection",
+      "mnemonique": "Prospection",
+      "label_default": "Prospection",
+      "definition_default": "Prospection à l'intérieur du gîte"
+    },
+    {
+      "type": "TYPE_VISITE_CHIRO",
+      "cd_nomenclature": "Capture",
+      "mnemonique": "Capture",
+      "label_default": "Capture",
+      "definition_default": "Capture au filet à l'entrée du gîte"
+    },
+    {
+      "type": "TYPE_VISITE_CHIRO",
+      "cd_nomenclature": "Non renseigné",
+      "mnemonique": "Non renseigné",
+      "label_default": "Non renseigné",
+      "definition_default": "Le type de visite n'est pas renseigné"
+    },
+    {
+      "type": "TYPE_EVENT",
+      "cd_nomenclature": "Aménagement",
+      "mnemonique": "Aménagement",
+      "label_default": "Aménagement",
+      "definition_default": "Aménagement"
+    },
+    {
+      "type": "TYPE_EVENT",
+      "cd_nomenclature": "Cohabitation",
+      "mnemonique": "Cohabitation",
+      "label_default": "Cohabitation",
+      "definition_default": "Cohabitation"
+    },
+    {
+      "type": "TYPE_EVENT",
+      "cd_nomenclature": "Condamnation",
+      "mnemonique": "Condamnation",
+      "label_default": "Condamnation",
+      "definition_default": "Condamnation"
+    },
+    {
+      "type": "TYPE_EVENT",
+      "cd_nomenclature": "Dégradation",
+      "mnemonique": "Dégradation",
+      "label_default": "Dégradation",
+      "definition_default": "Dégradation"
+    },
+    {
+      "type": "TYPE_EVENT",
+      "cd_nomenclature": "Dérangement",
+      "mnemonique": "Dérangement",
+      "label_default": "Dérangement",
+      "definition_default": "Dérangement"
+    },
+    {
+      "type": "TYPE_EVENT",
+      "cd_nomenclature": "Destruction",
+      "mnemonique": "Destruction",
+      "label_default": "Destruction",
+      "definition_default": "Destruction"
+    },
+    {
+      "type": "TYPE_EVENT",
+      "cd_nomenclature": "Eboulement",
+      "mnemonique": "Eboulement",
+      "label_default": "Eboulement",
+      "definition_default": "Eboulement"
+    },
+    {
+      "type": "TYPE_EVENT",
+      "cd_nomenclature": "Eclairage",
+      "mnemonique": "Eclairage",
+      "label_default": "Eclairage",
+      "definition_default": "Eclairage"
+    },
+    {
+      "type": "TYPE_EVENT",
+      "cd_nomenclature": "Effraction",
+      "mnemonique": "Effraction",
+      "label_default": "Effraction",
+      "definition_default": "Effraction"
+    },
+    {
+      "type": "TYPE_EVENT",
+      "cd_nomenclature": "Fête",
+      "mnemonique": "Fête",
+      "label_default": "Fête",
+      "definition_default": "Fête"
+    },
+    {
+      "type": "TYPE_EVENT",
+      "cd_nomenclature": "Fréquentation",
+      "mnemonique": "Fréquentation",
+      "label_default": "Fréquentation",
+      "definition_default": "Fréquentation"
+    },
+    {
+      "type": "TYPE_EVENT",
+      "cd_nomenclature": "Géocaching",
+      "mnemonique": "Géocaching",
+      "label_default": "Géocaching",
+      "definition_default": "Géocaching"
+    },
+    {
+      "type": "TYPE_EVENT",
+      "cd_nomenclature": "Pigeon",
+      "mnemonique": "Pigeon",
+      "label_default": "Pigeon",
+      "definition_default": "Pigeon"
+    },
+    {
+      "type": "TYPE_EVENT",
+      "cd_nomenclature": "Prédation",
+      "mnemonique": "Prédation",
+      "label_default": "Prédation",
+      "definition_default": "Prédation"
+    },
+    {
+      "type": "TYPE_EVENT",
+      "cd_nomenclature": "Refus propriétaire",
+      "mnemonique": "Refus propriétaire",
+      "label_default": "Refus propriétaire",
+      "definition_default": "Refus propriétaire"
+    },
+    {
+      "type": "TYPE_EVENT",
+      "cd_nomenclature": "Spéléologie",
+      "mnemonique": "Spéléologie",
+      "label_default": "Spéléologie",
+      "definition_default": "Spéléologie"
+    },
+    {
+      "type": "TYPE_EVENT",
+      "cd_nomenclature": "Travaux",
+      "mnemonique": "Travaux",
+      "label_default": "Travaux",
+      "definition_default": "Travaux"
+    },
+    {
+      "type": "TYPE_EVENT",
+      "cd_nomenclature": "Vandalisme",
+      "mnemonique": "Vandalisme",
+      "label_default": "Vandalisme",
+      "definition_default": "Vandalisme"
+    },
+    {
+      "type": "TYPE_EVENT",
+      "cd_nomenclature": "Autre évènement",
+      "mnemonique": "Autre évènement",
+      "label_default": "Autre évènement",
+      "definition_default": "Autre évènement"
+    },
+    {
+      "type": "TRACE_GUANO",
+      "cd_nomenclature": "Pas de trace",
+      "mnemonique": "Pas de trace",
+      "label_default": "Pas de trace",
+      "definition_default": "Pas de trace de guano"
+    },
+    {
+      "type": "TRACE_GUANO",
+      "cd_nomenclature": "Guano éparse localisé à l'entrée du site",
+      "mnemonique": "Guano éparse localisé à l'entrée du site",
+      "label_default": "Guano éparse localisé à l'entrée du site",
+      "definition_default": "Guano éparse localisé à l'entrée du site - indice swarming"
+    },
+    {
+      "type": "TRACE_GUANO",
+      "cd_nomenclature": "Guano éparse dans tout le site",
+      "mnemonique": "Guano éparse dans tout le site",
+      "label_default": "Guano éparse dans tout le site",
+      "definition_default": "Guano éparse dans tout le site"
+    },
+    {
+      "type": "TRACE_GUANO",
+      "cd_nomenclature": "Tas de guano",
+      "mnemonique": "Tas de guano",
+      "label_default": "Tas de guano - indice maternité",
+      "definition_default": "Tas de guano - indice maternité"
+    },
+    {
+      "type": "TYPE_ACTIVITE_CHIRO",
+      "cd_nomenclature": "Estivage",
+      "mnemonique": "Estivage",
+      "label_default": "Estivage",
+      "definition_default": "Estivage"
+    },
+    {
+      "type": "TYPE_ACTIVITE_CHIRO",
+      "cd_nomenclature": "Maternité",
+      "mnemonique": "Maternité",
+      "label_default": "Maternité",
+      "definition_default": "Maternité - Parturition"
+    },
+    {
+      "type": "TYPE_ACTIVITE_CHIRO",
+      "cd_nomenclature": "Maternité ?",
+      "mnemonique": "Maternité ?",
+      "label_default": "Maternité ?",
+      "definition_default": "Maternité ? - Parturition ?"
+    },
+    {
+      "type": "TYPE_ACTIVITE_CHIRO",
+      "cd_nomenclature": "Swarming",
+      "mnemonique": "Swarming",
+      "label_default": "Swarming",
+      "definition_default": "Swarming"
+    },
+    {
+      "type": "TYPE_ACTIVITE_CHIRO",
+      "cd_nomenclature": "Accouplement",
+      "mnemonique": "Accouplement",
+      "label_default": "Accouplement automnal",
+      "definition_default": "Accouplement automnal"
+    },
+    {
+      "type": "TYPE_ACTIVITE_CHIRO",
+      "cd_nomenclature": "Transit",
+      "mnemonique": "Transit",
+      "label_default": "Transit",
+      "definition_default": "Transit"
+    },
+    {
+      "type": "TYPE_ACTIVITE_CHIRO",
+      "cd_nomenclature": "Hibernation",
+      "mnemonique": "Hibernation",
+      "label_default": "Hibernation",
+      "definition_default": "Hibernation"
+    },
+    {
+      "type": "EMPLACEMENT_CHIROS",
+      "cd_nomenclature": "1",
+      "mnemonique": "Volume souterrain",
+      "label_default": "Volume souterrain",
+      "definition_default": "Chiro présent dans le volume de la cavité"
+    },
+    {
+      "type": "EMPLACEMENT_CHIROS",
+      "cd_nomenclature": "2",
+      "mnemonique": "Fissure",
+      "label_default": "Fissure",
+      "definition_default": "Chiro présent dans une fissure de la paroi de la cavité"
+    },
+    {
+      "type": "EMPLACEMENT_CHIROS",
+      "cd_nomenclature": "3",
+      "mnemonique": "Trou",
+      "label_default": "Trou",
+      "definition_default": ""
+    },
+    {
+      "type": "EMPLACEMENT_CHIROS",
+      "cd_nomenclature": "4",
+      "mnemonique": "Plaque",
+      "label_default": "Plaque",
+      "definition_default": ""
+    },
+    {
+      "type": "EMPLACEMENT_CHIROS",
+      "cd_nomenclature": "5",
+      "mnemonique": "Branche creuse / tronc creux",
+      "label_default": "Branche creuse / tronc creux",
+      "definition_default": ""
+    },
+    {
+      "type": "EMPLACEMENT_CHIROS",
+      "cd_nomenclature": "6",
+      "mnemonique": "Branche morte / cassure du bois",
+      "label_default": "Branche morte / cassure du bois",
+      "definition_default": ""
+    },
+    {
+      "type": "EMPLACEMENT_CHIROS",
+      "cd_nomenclature": "7",
+      "mnemonique": "Ecorce décolée",
+      "label_default": "Ecorce décolée",
+      "definition_default": ""
+    },
+    {
+      "type": "EMPLACEMENT_CHIROS",
+      "cd_nomenclature": "8",
+      "mnemonique": "Fente et fissure",
+      "label_default": "Fente et fissure",
+      "definition_default": ""
+    },
+    {
+      "type": "EMPLACEMENT_CHIROS",
+      "cd_nomenclature": "9",
+      "mnemonique": "Loge de pic",
+      "label_default": "Loge de pic",
+      "definition_default": ""
+    },
+    {
+      "type": "EMPLACEMENT_CHIROS",
+      "cd_nomenclature": "10",
+      "mnemonique": "Autre",
+      "label_default": "Autre",
+      "definition_default": ""
+    },
+    {
+      "type": "EMPLACEMENT_CHIROS",
+      "cd_nomenclature": "11",
+      "mnemonique": "Cave / crypte / vide sanitaire",
+      "label_default": "Cave / crypte / vide sanitaire",
+      "definition_default": ""
+    },
+    {
+      "type": "EMPLACEMENT_CHIROS",
+      "cd_nomenclature": "12",
+      "mnemonique": "Mur / façade / bardage / paroi",
+      "label_default": "Mur / façade / bardage / paroi",
+      "definition_default": ""
+    },
+    {
+      "type": "EMPLACEMENT_CHIROS",
+      "cd_nomenclature": "13",
+      "mnemonique": "Salle / pièce / cage d'escalier",
+      "label_default": "Salle / pièce / cage d'escalier",
+      "definition_default": ""
+    },
+    {
+      "type": "EMPLACEMENT_CHIROS",
+      "cd_nomenclature": "14",
+      "mnemonique": "Volet",
+      "label_default": "Volet",
+      "definition_default": ""
+    },
+    {
+      "type": "EMPLACEMENT_CHIROS",
+      "cd_nomenclature": "15",
+      "mnemonique": "Préau / appenti",
+      "label_default": "Préau / appenti",
+      "definition_default": ""
+    },
+    {
+      "type": "EMPLACEMENT_CHIROS",
+      "cd_nomenclature": "16",
+      "mnemonique": "Comble / grenier",
+      "label_default": "Comble / grenier",
+      "definition_default": ""
+    },
+    {
+      "type": "EMPLACEMENT_CHIROS",
+      "cd_nomenclature": "17",
+      "mnemonique": "Charpente / couverture",
+      "label_default": "Charpente / couverture",
+      "definition_default": ""
+    },
+    {
+      "type": "EMPLACEMENT_CHIROS",
+      "cd_nomenclature": "18",
+      "mnemonique": "Cheminée",
+      "label_default": "Cheminée",
+      "definition_default": ""
+    },
+    {
+      "type": "EMPLACEMENT_CHIROS",
+      "cd_nomenclature": "19",
+      "mnemonique": "Clocher / tour / donjon",
+      "label_default": "Clocher / tour / donjon",
+      "definition_default": ""
+    },
+    {
+      "type": "EMPLACEMENT_CHIROS",
+      "cd_nomenclature": "20",
+      "mnemonique": "Joint de dilatation",
+      "label_default": "Joint de dilatation",
+      "definition_default": ""
+    },
+    {
+      "type": "EMPLACEMENT_CHIROS",
+      "cd_nomenclature": "21",
+      "mnemonique": "Corniche",
+      "label_default": "Corniche",
+      "definition_default": ""
+    },
+    {
+      "type": "EMPLACEMENT_CHIROS",
+      "cd_nomenclature": "22",
+      "mnemonique": "Culée",
+      "label_default": "Culée",
+      "definition_default": ""
+    },
+    {
+      "type": "EMPLACEMENT_CHIROS",
+      "cd_nomenclature": "23",
+      "mnemonique": "Galerie",
+      "label_default": "Galerie",
+      "definition_default": ""
+    },
+    {
+      "type": "EMPLACEMENT_CHIROS",
+      "cd_nomenclature": "24",
+      "mnemonique": "Tablier",
+      "label_default": "Tablier",
+      "definition_default": ""
+    },
+    {
+      "type": "EMPLACEMENT_CHIROS",
+      "cd_nomenclature": "25",
+      "mnemonique": "Voute",
+      "label_default": "Voute",
+      "definition_default": ""
+    },
+    {
+      "type": "EMPLACEMENT_CHIROS",
+      "cd_nomenclature": "26",
+      "mnemonique": "Barbacane / gargouille / drain",
+      "label_default": "Barbacane / gargouille / drain",
+      "definition_default": ""
     }
   ]
 }
